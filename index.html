@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Architect | Louvre Abu Dhabi</title>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="experience">
+      <canvas id="scene" aria-label="Interactive 3D Louvre Abu Dhabi model"></canvas>
+
+      <header class="topbar">
+        <a class="brand" href="./index.html" aria-label="Architect home">
+          <span class="brand-mark"></span>
+          <span>Architect</span>
+        </a>
+        <nav class="nav" aria-label="Buildings">
+          <a href="#louvre">Louvre Abu Dhabi</a>
+          <a href="#references">References</a>
+        </nav>
+      </header>
+
+      <section id="louvre" class="stage-panel stage-intro">
+        <p class="eyebrow">Building 01</p>
+        <h1>Louvre Abu Dhabi</h1>
+        <p class="summary">Blueprint massing evolves into a floating architectural render while the model rotates with scroll and touch.</p>
+      </section>
+
+      <section class="stage-panel stage-shift">
+        <p class="eyebrow">Scroll State</p>
+        <h2>From plan logic to built form</h2>
+      </section>
+
+      <section id="references" class="reference-strip" aria-label="Reference images">
+        <figure>
+          <img src="./lv_top.jpg" alt="Aerial top view of Louvre Abu Dhabi dome">
+        </figure>
+        <figure>
+          <img src="./lv_5.jpg" alt="Aerial side view of Louvre Abu Dhabi over water">
+        </figure>
+        <figure>
+          <img src="./lv_1.webp" alt="Louvre Abu Dhabi dome from a low aerial angle">
+        </figure>
+        <figure>
+          <img src="./lv_3.webp" alt="Wide aerial image of the Louvre Abu Dhabi site">
+        </figure>
+      </section>
+    </main>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.165.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.165.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
